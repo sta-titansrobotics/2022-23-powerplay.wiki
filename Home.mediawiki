@@ -1,3 +1,9 @@
 Welcome to the 2022-23-powerplay wiki!
+
 This code is based off of the First Tech Challenge repository for the 2022-2023 season
-This wiki will document current issues, how they were solved, and the main functions of the code, as well as Provisioning the robot controller and driver hub for use
+
+This wiki will document current issues, how they were solved, and the main functions of the code, as well as provisioning the robot controller and driver hub for use
+
+If you’re stuck on something during the coding of provisioning process, don’t be afraid to reach out.
+
+No titan walks alone of course.
