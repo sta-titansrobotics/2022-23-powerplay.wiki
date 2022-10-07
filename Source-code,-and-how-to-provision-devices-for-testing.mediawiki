@@ -1,0 +1,10 @@
+The main code is based off of the FTC Robot Controller app, to get it on a device, it must be grade built/compiled within android studio, and pushed to the device using adb (the android debug bridge)
+To download ADB, alongside the rest of android’s platform tools (fastboot, and helper tools for the adb command), download them from the link below for Windows, MacOS, or Linux.
+
+https://developer.android.com/studio/releases/platform-tools
+
+The FTC Driver Hub app is a different story however, it must be installed from an APK File on the device that is 
+going to be used as the driver station.
+Installation can be found on this Guide by First, found in the link below, alongside the APK File.
+
+http://firsttechchallenge.blogspot.com/2021/02/installing-ftc-apps-without-google-play.html
